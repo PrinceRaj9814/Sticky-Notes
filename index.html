@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sticky Notes App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Sticky.css" />
+
+</head>
+<body>
+  <div class="app-container">
+    <h1 class="app-title">✨ My Sticky Notes ✨</h1>
+
+    <div class="toolbar">
+      <button id="addNoteBtn" class="btn primary">+ Add Note</button>
+      <button id="deleteSelectedBtn" class="btn danger">🗑 Delete Selected</button>
+      <button id="deleteAllBtn" class="btn danger-outline">🧹 Delete All</button>
+    </div>
+
+    <div id="notesContainer" class="notes-container"></div>
+
+  </div>
+
+  <script src="Sticky.js"></script>
+</body>
+</html>
